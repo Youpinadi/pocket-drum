@@ -300,3 +300,29 @@ kbd {
 }
 .grid-label .kbd-extra { margin-left: -4px; }
 .fill-name { font-size: 0.8rem; color: var(--text-2); font-style: italic; }
+
+/* ─── Back to the homepage ────────────────────────────── */
+
+.back-link {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin-right: -4px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg-3);
+  color: var(--text-2);
+  transition: color 0.15s, border-color 0.15s;
+}
+.back-link:hover { color: var(--text); border-color: var(--text-2); }
+.back-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.back-link svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

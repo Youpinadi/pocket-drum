@@ -103,6 +103,9 @@ export function App() {
   return (
     <div className="app">
       <header className="toolbar">
+        <a className="back-link" href="https://youpinadi.github.io/" title="Back to youpinadi.github.io" aria-label="Back to youpinadi.github.io">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6" /></svg>
+        </a>
         <h1>Drum Beats</h1>
 
         <button className={`btn btn-play ${playing ? 'is-playing' : ''}`} onClick={togglePlay} title="Space">
